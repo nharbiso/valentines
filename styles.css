@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%; /* required to make body occupy the full viewport by default */
+}
+
+#confetti {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+#container {
+  height: 100%;
+  display: flex;
+  align-items: center; /* horizontal */
+  justify-content: center; /* vertical */
+  flex-direction: column;
+}
+
+#button-container {
+  margin: 20px
+}
+
+img {
+  height: 50%;
+}
+
+button {
+  font-size: 18px;      /* text size */
+  padding: 6px 12px;  /* vertical | horizontal */
+}
